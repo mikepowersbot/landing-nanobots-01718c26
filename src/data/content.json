@@ -1,0 +1,35 @@
+{
+  "businessName": "NanoBots",
+  "tagline": "Building the future of bots with nano precision.",
+  "description": "We are on a mission to revolutionize the bots industry through cutting-edge nano technology. Our products combine elegance with absurd functionality, delivering a user experience that defies conventional logic. Whether you're a professional or a hobbyist, NanoBots has something special for you.",
+  "features": [
+    {
+      "title": "Nano-Powered",
+      "description": "Our nano engine ensures unmatched performance and reliability."
+    },
+    {
+      "title": "Zero-Friction",
+      "description": "We remove complexity so you can focus on what matters."
+    },
+    {
+      "title": "Globally Scalable",
+      "description": "From your garage to Mars, we scale with your dreams."
+    }
+  ],
+  "testimonials": [
+    {
+      "name": "Dr. Amelia V.",
+      "role": "Chief Scientist, WeirdCorp",
+      "text": "I've never seen anything like NanoBots. It changed my life in 3.2 seconds."
+    },
+    {
+      "name": "Jamie K.",
+      "role": "Indie Hacker",
+      "text": "The support team answered my psychic query before I even asked. Mind-blowing."
+    }
+  ],
+  "cta": {
+    "heading": "Ready to join the revolution?",
+    "buttonText": "Start Free Trial"
+  }
+}
